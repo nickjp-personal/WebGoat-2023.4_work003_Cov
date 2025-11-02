@@ -7,6 +7,13 @@
 [![Gitter](https://badges.gitter.im/OWASPWebGoat/community.svg)](https://gitter.im/OWASPWebGoat/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 [![Discussions](https://img.shields.io/github/discussions/WebGoat/WebGoat)](https://github.com/WebGoat/WebGoat/discussions)
 
+# Scan info
+
+<a href="https://scan.coverity.com/projects/nickjp-personal-webgoat-2023-4_work003_cov">
+  <img alt="Coverity Scan Build Status"
+       src="https://scan.coverity.com/projects/32589/badge.svg"/>
+</a>
+
 # Introduction
 
 WebGoat is a deliberately insecure web application maintained by [OWASP](http://www.owasp.org/) designed to teach web
